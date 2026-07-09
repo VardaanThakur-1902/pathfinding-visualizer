@@ -1,0 +1,40 @@
+.node {
+  width: 25px;
+  height: 25px;
+
+  border: 1px solid #d6d6d6;
+
+  display: inline-block;
+}
+
+.wall {
+  background: black;
+}
+
+.start {
+  background-color: #2ecc71;
+}
+
+.end {
+  background-color: #e74c3c;
+}
+
+.wall {
+  background-color: #2c3e50;
+}
+
+.visited {
+  background: #4fc3f7;
+}
+
+.path {
+  background: gold;
+}
+
+.weight {
+    background-color: #f39c12;
+}
+
+.visited-weight {
+  background-color: #8e44ad; /* Purple, or another distinct color */
+}
